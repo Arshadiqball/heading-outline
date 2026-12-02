@@ -1,0 +1,16 @@
+{
+  "headings": [
+    {
+      "level": 1,
+      "text": "Invoices"
+    },
+    {
+      "level": 2,
+      "text": "Totals"
+    },
+    {
+      "level": 3,
+      "text": "Lines"
+    }
+  ]
+}
